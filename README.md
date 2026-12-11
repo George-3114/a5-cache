@@ -2,7 +2,7 @@
 
 Spring Boot 3 (Java 17) product API with Spring Cache + Caffeine, packaged with Docker.
 
-- **Student:** George Mourad Morris (22P0114)
+- **Student:** George Mourad Mourice (22P0114)
 - **GitHub repo:** https://github.com/George-3114/a5-cache
 - **Docker Hub repo (private):** https://hub.docker.com/r/george3114/a5-cache
 
